@@ -4,249 +4,272 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Henry Adeleke</title>
-<meta name="description" content="Henry Adeleke: AI Product & Engineering Leader and full-stack and mobile engineer. Enterprise, fintech and AI platforms built end to end.">
+<meta name="description" content="Henry Adeleke: AI Product & Engineering Leader and full-stack and mobile engineer. Every claim on this page links to its evidence.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
-/* VOICE personal and confident, but calm: a senior builder's own site
-   IDEA a well-made studio portrait card: the person first, then the work laid out like case files
-   PICTURE his portrait, large, on its own warm backdrop, with his availability pinned to it
-   COLOUR white page, near-black ink, warm umber #4a3b37 from the photo backdrop, gold #e0b43c from his shirt as the one accent
-   TYPE Inter Tight for headlines and figures, Inter for text
-   LAYOUT laptop: headline left, portrait right; phone: headline, portrait, then figures */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121010);--ink:light-dark(#151211,#f2eeec);--mute:light-dark(#5f5754,#b3aaa6);--line:light-dark(#e8e3e1,#2c2624);--soft:light-dark(#f5f2f1,#1b1716);--umber:#4a3b37;--umber2:#2e2523;--gold:#e0b43c;--goldink:light-dark(#8a6a12,#f0c75a)}
+/* VOICE work: a hiring dossier a recruiter can verify in five minutes
+   IDEA a claims-and-evidence file: every statement sits beside the link that proves it
+   PICTURE the at-a-glance panel with portrait, plus evidence links attached to every claim and figure
+   COLOUR white paper, near-black ink, warm grey panels, one deep green for "verified" evidence marks
+   TYPE Inter Tight headlines, Inter text, JetBrains Mono for field labels and links
+   LAYOUT one strong reading column (max 920px) with wide panels; phone: same order, stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111312);--ink:light-dark(#141615,#eceeed);--mute:light-dark(#5c6360,#a3aaa7);--line:light-dark(#e3e6e4,#2a2e2c);--panel:light-dark(#f5f6f5,#191c1b);--ok:light-dark(#0f7a4a,#5fd39a);--okbg:light-dark(#e6f4ec,#13281e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px;scroll-behavior:smooth}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.num{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.025em;line-height:1.05;margin:0}
-h2{font-size:clamp(30px,3.6vw,44px);text-wrap:balance}
+h1,h2,h3,.big{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.025em;line-height:1.08;margin:0}
+.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,monospace;font-size:13.5px}
 a{color:inherit}
-img{max-width:100%;display:block}
-.wrap{max-width:1200px;margin:0 auto}
-.band{padding-block:clamp(40px,6vw,96px);padding-inline:max(5vw,18px)}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);transition:transform .15s}
-.btn.solid{background:var(--ink);color:var(--bg)}
-.btn:hover{transform:translateY(-1px)}
-.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.col{max-width:920px;margin:0 auto;padding-inline:max(5vw,18px)}
+section{padding-block:clamp(40px,6vw,72px);border-top:1px solid var(--line)}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:24px}
+.sh .mono{color:var(--mute)}
+.sh h2{font-size:clamp(26px,3vw,34px)}
+.ev{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--ok);background:var(--okbg);border-radius:999px;padding:3px 10px}
+.ev svg{width:13px;height:13px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:8px;margin-top:14px}
+.links a{display:flex;flex-direction:column;justify-content:center;min-height:52px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;background:var(--bg)}
+.links a:hover{border-color:var(--ok)}
+.links b{font-size:14.5px;font-weight:600}
+.links span{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--mute);overflow-wrap:anywhere}
+a:focus-visible,button:focus-visible{outline:3px solid var(--ok);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <style>
-.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;padding:14px max(5vw,18px)}
-.nav b{font-family:"Inter Tight",sans-serif;font-size:18px;margin-right:auto}
-.nav a{text-decoration:none;font-size:15px;color:var(--mute);padding:6px 0}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .col{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;padding-block:13px}
+.nav b{font-family:"Inter Tight",sans-serif;font-size:17px;margin-right:auto}
+.nav a{text-decoration:none;font-size:14.5px;color:var(--mute);padding:6px 0}
 .nav a:hover{color:var(--ink)}
-.nav .links{display:contents}
-@media(max-width:560px){.nav .links{display:none}}
+.nav .menu{display:contents}
+@media(max-width:620px){.nav .menu{display:none}}
 </style>
-<nav class="nav" aria-label="Main"><div class="wrap">
+<nav class="nav" aria-label="Main"><div class="col">
   <b>Henry Adeleke</b>
-  <span class="links"><a href="#work">Work</a><a href="#code">Code</a><a href="#about">About</a></span>
+  <span class="menu"><a href="#claims">Claims</a><a href="#impact">Impact</a><a href="#projects">Projects</a><a href="#repos">Code</a><a href="#experience">Experience</a></span>
   <a href="#contact" style="color:var(--ink);font-weight:600">Contact</a>
 </div></nav>
 
 <style>
-.hero .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,72px);align-items:center}
-.hello{font-size:17px;color:var(--mute);margin:0 0 18px}
-.hello b{color:var(--ink)}
-.hero h1{font-size:clamp(42px,5.6vw,72px)}
-.hero h1 em{font-style:normal}
-.hero .lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);max-width:33em;margin:22px 0 0}
-.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.portrait{position:relative;background:linear-gradient(170deg,#5a4843,var(--umber2));border-radius:24px;overflow:hidden;aspect-ratio:4/5}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-.pin{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(21,18,17,.82);backdrop-filter:blur(6px);color:#fff;border-radius:14px;padding:14px 16px;display:flex;align-items:center;gap:12px;font-size:14.5px;line-height:1.4}
-.dot{width:10px;height:10px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.25);flex:none}
-.pin b{display:block;font-size:15.5px}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.portrait{max-width:440px;aspect-ratio:1/1}}
+.top{padding-block:clamp(36px,6vw,64px) clamp(32px,5vw,56px)}
+.idrow{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,32px);align-items:center}
+.idrow img{width:clamp(96px,14vw,148px);height:clamp(96px,14vw,148px);object-fit:cover;object-position:50% 28%;border-radius:18px;background:#3a2e2b}
+.kick{color:var(--mute);margin:0 0 8px}
+.top h1{font-size:clamp(40px,6vw,64px)}
+.role{font:600 clamp(18px,2vw,22px)/1.3 "Inter Tight",sans-serif;margin:10px 0 0}
+.role span{color:var(--mute);font-weight:500}
+.say{font-size:clamp(17px,1.7vw,19px);color:var(--mute);max-width:40em;margin:22px 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:10px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);background:var(--bg);font-size:15.5px;cursor:pointer;color:var(--ink);font-family:inherit}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.mail{margin-top:10px;color:var(--mute)}
+.glance{margin-top:30px;background:var(--panel);border-radius:14px;padding:clamp(16px,2.4vw,24px)}
+.glance dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:9px 24px;margin:12px 0 0}
+.glance dt{color:var(--mute)}
+.glance dd{margin:0}
+.glance .ok{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--ok)}
+.glance .ok i{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px var(--okbg)}
+@media(max-width:520px){.idrow{grid-template-columns:minmax(0,1fr)}.glance dl{grid-template-columns:minmax(0,1fr);gap:2px}.glance dd{margin-bottom:10px}}
 </style>
-<header class="band hero" id="top">
-  <div class="wrap">
+<header class="top" id="top"><div class="col">
+  <div class="idrow">
+    <img src="henry.jpg" alt="Portrait of Henry Adeleke" width="853" height="1280">
     <div>
-      <p class="hello"><b>Henry Adeleke</b> · AI Product &amp; Engineering Leader · Full-Stack &amp; Mobile Engineer</p>
-      <h1>I design products, then I <em>build them</em> end to end.</h1>
-      <p class="lead">Requirements, architecture, code, payments, AI and deployment. In 2026 I built two production platforms myself: an enterprise operating system with an AI agent layer, and a commerce, logistics and payments platform.</p>
-      <div class="cta">
-        <a class="btn solid" href="#work">See my work</a>
-        <a class="btn" href="#contact">Get in touch</a>
-      </div>
-    </div>
-    <div class="portrait">
-      <img src="henry.jpg" alt="Portrait of Henry Adeleke" width="853" height="1280">
-      <div class="pin"><span class="dot"></span><div><b>Open to remote roles</b>Nigeria · overlaps US, UK and EU hours · available in 1 week</div></div>
+      <p class="kick mono">Product + engineering · building products since 2019</p>
+      <h1>Henry Adeleke</h1>
+      <p class="role">AI Product &amp; Engineering Leader <span>· also Full-Stack &amp; Mobile Engineer</span></p>
     </div>
   </div>
-</header>
+  <p class="say">I design products and build them end to end, for systems that move real money and run real operations. Every claim on this page links to its evidence.</p>
+  <div class="cta">
+    <button class="btn solid" type="button" id="copy">Copy email</button>
+    <a class="btn" href="https://github.com/Henry-Adeleke">GitHub profile</a>
+  </div>
+  <p class="mail mono" id="mail">henrysolomon50@gmail.com</p>
+
+  <div class="glance">
+    <span class="mono" style="color:var(--mute)">At a glance</span>
+    <dl>
+      <dt class="mono">Status</dt><dd><span class="ok"><i></i>Available</span> · open to remote roles now</dd>
+      <dt class="mono">Based in</dt><dd>Nigeria (West Africa Time, UTC+1)</dd>
+      <dt class="mono">Overlap</dt><dd>Full overlap with UK and Central Europe; flexible to cover US Eastern mornings</dd>
+      <dt class="mono">Roles</dt><dd>AI Product Manager · Product Engineer · Full-Stack Engineer · Technical Product Lead</dd>
+      <dt class="mono">Notice</dt><dd>1 week</dd>
+      <dt class="mono">Now</dt><dd>Chief Innovation Officer, Bems Group (hands-on)</dd>
+    </dl>
+    <div class="links">
+      <a href="https://github.com/Henry-Adeleke"><b>GitHub</b><span>github.com/Henry-Adeleke</span></a>
+      <a href="https://www.linkedin.com/in/henryadeleke"><b>LinkedIn</b><span>linkedin.com/in/henryadeleke</span></a>
+    </div>
+  </div>
+</div></header>
 
 <style>
-.figs{border-block:1px solid var(--line)}
-.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.figs .f{padding:28px max(2vw,14px);border-inline-start:1px solid var(--line)}
-.figs .f:first-child{border:0}
-.figs .num{font-size:clamp(30px,3.4vw,44px);white-space:nowrap}
-.figs span{display:block;color:var(--mute);font-size:14.5px;margin-top:8px;line-height:1.4}
-@media(max-width:760px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.figs .f:nth-child(3){border:0}.figs .f:nth-child(n+3){border-top:1px solid var(--line)}}
+.claim{padding:22px 0;border-top:1px solid var(--line)}
+.claim:first-of-type{border-top:0;padding-top:0}
+.claim .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:center}
+.claim .mono{color:var(--mute)}
+.claim h3{font-size:clamp(21px,2.3vw,26px);margin:6px 0 8px}
+.claim p{margin:0;max-width:44em}
 </style>
-<section class="figs" aria-label="Key figures" style="padding-inline:max(5vw,18px)">
-  <div class="wrap">
-    <div class="f"><div class="num">494k</div><span>lines of production code I wrote in 2026</span></div>
-    <div class="f"><div class="num">1,100+</div><span>API endpoints across two platforms</span></div>
-    <div class="f"><div class="num">₦6B+</div><span>processed on a platform I led from zero</span></div>
-    <div class="f"><div class="num">7,000+</div><span>agents and merchants on that network</span></div>
-  </div>
-</section>
+<section id="claims"><div class="col">
+  <div class="sh"><span class="mono">01</span><h2>Claims, with evidence</h2></div>
+  <div id="claimlist"></div>
+</div></section>
 
 <style>
-.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:end;margin-bottom:clamp(28px,4vw,48px)}
-.head p{margin:0;color:var(--mute);font-size:17px}
-.proj{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);padding-block:clamp(28px,4vw,48px);border-top:1px solid var(--line);align-items:start}
-.proj:nth-child(even) .shot{order:-1}
-.kicker{font-size:14px;font-weight:600;color:var(--goldink);margin:0 0 10px}
-.proj h3{font-size:clamp(24px,2.4vw,32px)}
-.proj p.d{color:var(--mute);margin:14px 0 18px;font-size:16.5px}
-.proj ul{margin:0;padding:0;list-style:none}
-.proj li{padding:9px 0 9px 22px;border-top:1px solid var(--line);position:relative}
-.proj li::before{content:"";position:absolute;left:2px;top:19px;width:8px;height:8px;border-radius:2px;background:var(--gold)}
-.go{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--gold)}
-.shot{background:var(--umber2);color:#f2eeec;border-radius:20px;padding:clamp(20px,2.4vw,30px);position:relative;overflow:hidden}
-.shot::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,rgba(224,180,60,.35),transparent 70%)}
-.shot .big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 16px;position:relative}
-.shot .num{font-size:clamp(28px,3vw,38px);color:#fff;white-space:nowrap}
-.shot small{display:block;color:#cdbfba;font-size:13.5px;margin-top:4px;line-height:1.35}
-.stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14);position:relative}
-.stack span{font-size:13.5px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:4px 10px;color:#eee}
-.shot .role{position:relative;margin:0 0 18px;font-size:14px;color:var(--gold);font-weight:600}
-@media(max-width:860px){.proj{grid-template-columns:minmax(0,1fr)}.proj:nth-child(even) .shot{order:0}.head{grid-template-columns:minmax(0,1fr)}}
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.r{border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
+.r .big{font-size:clamp(30px,3.6vw,42px);white-space:nowrap}
+.r .what{font-weight:600;margin:6px 0 2px}
+.r .ctx{color:var(--mute);font-size:14.5px;margin:0 0 12px}
+.r .foot{margin-top:auto}
+@media(max-width:640px){.res{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="work">
-  <div class="wrap">
-    <div class="head">
-      <h2>Selected work</h2>
-      <p>The first two belong to clients, so their code is private. Each links to a full case study: architecture, data model, workflows, AI design and the decisions behind them.</p>
-    </div>
-    <div id="projects"></div>
-  </div>
-</section>
+<section id="impact"><div class="col">
+  <div class="sh"><span class="mono">02</span><h2>Impact</h2></div>
+  <div class="res" id="results"></div>
+</div></section>
 
 <style>
-.code{background:var(--soft)}
-.code .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,64px);align-items:start}
-.code p{color:var(--mute);font-size:17px}
-.rules{list-style:none;margin:0;padding:0}
-.rules li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:16px;padding:13px 0;border-top:1px solid var(--line)}
-.rules b{font-weight:600}
-.rules span{color:var(--mute)}
-.term{background:#151211;color:#f2eeec;border-radius:14px;padding:16px 18px;font:14px/1.7 ui-monospace,Menlo,Consolas,monospace;margin-top:22px;overflow-x:auto}
-.term .ok{color:#86efac}
-@media(max-width:860px){.code .wrap{grid-template-columns:minmax(0,1fr)}.rules li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.proj{padding:26px 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.proj .mono{color:var(--mute)}
+.proj h3{font-size:clamp(22px,2.4vw,28px);margin:6px 0 8px}
+.proj .desc{margin:0;max-width:46em}
+.out{margin:14px 0 0;padding:12px 14px;background:var(--panel);border-radius:10px}
+.out b{display:block;font-size:14px;color:var(--mute);font-weight:600;margin-bottom:2px}
+.meta{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 20px;margin:14px 0 0}
+.meta dt{color:var(--mute)}
+.meta dd{margin:0}
+@media(max-width:520px){.meta{grid-template-columns:minmax(0,1fr);gap:0}.meta dd{margin-bottom:8px}}
 </style>
-<section class="band code" id="code">
-  <div class="wrap">
-    <div>
-      <p class="kicker">Public code</p>
-      <h2>wallet-payouts-api</h2>
-      <p>A public version of the money patterns from my enterprise work, written from scratch in TypeScript: how I build where mistakes cost real money.</p>
-      <div class="cta" style="margin-top:6px"><a class="btn solid" href="https://github.com/Henry-Adeleke/wallet-payouts-api">Read the code</a></div>
-      <div class="term" aria-label="Test run output"><div>$ npm test</div><div><span class="ok">✓</span> ledger · money · locks · wallet · webhooks · http</div><div><span class="ok">Tests  39 passed (39)</span></div></div>
-    </div>
-    <ul class="rules" id="rules"></ul>
-  </div>
-</section>
+<section id="projects"><div class="col">
+  <div class="sh"><span class="mono">03</span><h2>Projects</h2></div>
+  <div id="projlist"></div>
+</div></section>
 
 <style>
-.about .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px)}
-.about .intro p{color:var(--mute);font-size:17px}
-.how{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}
-.how div{background:var(--soft);border-radius:14px;padding:16px}
-.how b{display:block;font-family:"Inter Tight",sans-serif;font-size:17px;margin-bottom:4px}
-.how p{margin:0;color:var(--mute);font-size:14.5px}
-.tl{list-style:none;margin:0;padding:0}
-.tl li{display:grid;grid-template-columns:minmax(130px,1fr) minmax(0,3fr);gap:20px;padding:18px 0;border-top:1px solid var(--line)}
-.tl .when{color:var(--mute);font-size:14.5px;white-space:nowrap}
-.tl h3{font-size:19px;line-height:1.25}
-.tl .org{font-weight:600;color:var(--goldink);margin:2px 0 4px;font-size:15px}
-.tl p{margin:0;color:var(--mute);font-size:15.5px}
-.skills{margin-top:26px}
-.skills h3{font-size:19px;margin-bottom:10px}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chips span{border:1px solid var(--line);border-radius:999px;padding:5px 11px;font-size:14px}
-@media(max-width:900px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.how{grid-template-columns:minmax(0,1fr)}.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+.repos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.repo{border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;display:flex;flex-direction:column;gap:6px;min-height:120px}
+.repo:hover{border-color:var(--ok)}
+.repo b{font-family:"JetBrains Mono",monospace;font-size:14.5px;overflow-wrap:anywhere}
+.repo p{margin:0;color:var(--mute);font-size:14.5px}
+.repo small{margin-top:auto;color:var(--mute);font-size:13px}
+.note{color:var(--mute);font-size:14px;margin:12px 0 0}
+@media(max-width:640px){.repos{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band about" id="about">
-  <div class="wrap">
-    <div class="intro">
-      <h2>Product judgment, hands-on engineering</h2>
-      <p>I am Chief Innovation Officer at Bems Group, and I still write the code. I came up through product, so I start from the business problem, then design, build and run the system myself. I lead engineering through AI coding agents: I write the specifications and architecture, set the rules, and review, test and own every change.</p>
-      <div class="how" id="how"></div>
-      <div class="skills"><h3>Tools I work with</h3><div class="chips" id="chips"></div></div>
-    </div>
-    <div>
-      <h3 style="font-size:22px;margin-bottom:6px">Experience</h3>
-      <ol class="tl" id="tl"></ol>
-      <p style="color:var(--mute);font-size:15px;border-top:1px solid var(--line);padding-top:16px;margin:0"><b style="color:var(--ink)">Education</b> · HND, Mechanical Engineering (Plant &amp; Power), Federal Polytechnic Ado-Ekiti, 2023 · ND, Mechanical Engineering, 2020</p>
-    </div>
-  </div>
-</section>
+<section id="repos"><div class="col">
+  <div class="sh"><span class="mono">04</span><h2>Public repositories</h2></div>
+  <div class="repos" id="repolist"></div>
+  <p class="note" id="reponote">Read live from GitHub when this page opens.</p>
+</div></section>
 
 <style>
-.foot{background:var(--umber2);color:#f2eeec}
-.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
-.foot h2{font-size:clamp(34px,4.4vw,56px)}
-.foot h2 em{font-style:normal;color:var(--gold)}
-.foot p{color:#cdbfba;font-size:17px}
-.contact{display:grid;gap:10px}
-.contact a,.contact div{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:0 18px;border:1px solid rgba(255,255,255,.2);border-radius:14px;text-decoration:none;font-weight:600}
-.contact a:hover{border-color:var(--gold)}
-.contact span{font-weight:400;color:#cdbfba;overflow-wrap:anywhere;text-align:right}
-.contact button{font:600 14px Inter,sans-serif;background:var(--gold);color:#151211;border:0;border-radius:999px;min-height:36px;padding:0 14px;cursor:pointer}
-.legal{color:#a99a95;font-size:13.5px;margin-top:40px}
-@media(max-width:800px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+.job{padding:22px 0;border-top:1px solid var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job .mono{color:var(--mute)}
+.job h3{font-size:21px;margin:6px 0 6px;line-height:1.25}
+.job p{margin:0}
+.job ul{margin:10px 0 0;padding-left:18px}
+.job li{margin:4px 0}
+.skills{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 22px;margin:0}
+.skills dt{color:var(--mute)}
+.skills dd{margin:0}
+@media(max-width:520px){.skills{grid-template-columns:minmax(0,1fr);gap:0}.skills dd{margin-bottom:12px}}
 </style>
-<footer class="band foot" id="contact">
-  <div class="wrap">
-    <div>
-      <h2>Building something that has to <em>work</em>?</h2>
-      <p>I am looking for a remote role in AI product, product engineering or full-stack engineering, especially in fintech. I can start in one week.</p>
-    </div>
-    <div class="contact">
-      <div>Email <span id="mail">henrysolomon50@gmail.com</span><button type="button" id="copy">Copy</button></div>
-      <a href="https://www.linkedin.com/in/henryadeleke">LinkedIn <span>in/henryadeleke</span></a>
-      <a href="https://github.com/Henry-Adeleke">GitHub <span>Henry-Adeleke</span></a>
-    </div>
+<section id="experience"><div class="col">
+  <div class="sh"><span class="mono">05</span><h2>Experience</h2></div>
+  <div id="joblist"></div>
+  <p class="note" style="border-top:1px solid var(--line);padding-top:16px"><b style="color:var(--ink)">Education</b> · HND, Mechanical Engineering (Plant &amp; Power), Federal Polytechnic Ado-Ekiti, 2023 · ND, Mechanical Engineering, 2020</p>
+</div></section>
+
+<section id="skills"><div class="col">
+  <div class="sh"><span class="mono">06</span><h2>Skills and how I work</h2></div>
+  <dl class="skills" id="skilllist"></dl>
+</div></section>
+
+<style>
+.contact{background:var(--panel)}
+.contact h2{font-size:clamp(30px,4vw,44px)}
+.contact p{color:var(--mute);font-size:17px;max-width:38em}
+.legal{color:var(--mute);font-size:13px;margin-top:36px}
+</style>
+<section class="contact" id="contact"><div class="col">
+  <h2>Let's talk</h2>
+  <p>I'm looking for a remote role in AI product, product engineering or full-stack engineering, especially in fintech. I can start in one week.</p>
+  <div class="links" style="max-width:720px">
+    <a href="#top" id="mail2"><b>Email · tap to copy</b><span>henrysolomon50@gmail.com</span></a>
+    <a href="https://www.linkedin.com/in/henryadeleke"><b>LinkedIn</b><span>linkedin.com/in/henryadeleke</span></a>
+    <a href="https://github.com/Henry-Adeleke"><b>GitHub</b><span>github.com/Henry-Adeleke</span></a>
   </div>
-  <div class="wrap"><p class="legal">© 2026 Henry Adeleke · Client systems are described without their names or code.</p></div>
-</footer>
+  <p class="legal">© 2026 Henry Adeleke · Client systems are described without their names or code. Figures from client work are available for reference checks.</p>
+</div></section>
 
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const projects=[
- {kicker:'Enterprise · fintech · AI',title:'An operating system for a group of companies',text:'Money, people and work for a multi-subsidiary group in one platform, with an AI agent that prepares actions and a human who approves them.',points:['AI agent layer: 20 tool APIs and 12 staged action types, signed delegation, human approval on every write','Double-entry wallets, payroll and bank payouts with reconciliation','HR, face-recognition and geofenced attendance','Project management with Scrum, Kanban, Waterfall, Hybrid and team chat'],role:'Product owner, architect, main engineer',stats:[['287k','lines of code'],['440','API endpoints'],['171','data models'],['807 / 827','commits mine']],stack:['Next.js','TypeScript','Fastify','Prisma','PostgreSQL','Redis','Flutter','n8n','Docker'],link:'https://github.com/Henry-Adeleke/enterprise-operating-system-case-study'},
- {kicker:'Commerce · logistics · AI',title:'Commerce, delivery and AI for a food business',text:'Online and in-store sales, warehouses, suppliers and door delivery on one API, with an AI cooking assistant that fills the cart.',points:['Storefront, a 100+ screen back office, point of sale and a driver app','Dispatch engine with zone batching and database locks, road routing, live tracking','Paystack, Monnify and Moniepoint payments with customer and driver wallets','AI assistant, semantic search, dynamic pricing, fraud checks and forecasting'],role:'Product owner, architect, lead engineer',stats:[['207k','lines of code'],['702','API endpoints'],['73','database tables'],['1,025','commits, led the team']],stack:['React','Express','PostgreSQL','Supabase','Socket.io','Gemini','n8n','Nginx'],link:'https://github.com/Henry-Adeleke/commerce-logistics-platform-case-study'},
- {kicker:'Govtech · payments · product',title:'Government revenue collection, from a blank page',text:'Designed as founding product manager, then led product and platform as Head of Product, through a second state.',points:['Field research with agents and non-technical users','Bank-grade integrations with Access Bank, Keystone Bank, GTBank, Monnify and Paystack','Second state on the same product core: 18 LGAs, 16 revenue modules','Enumeration, billing, collection, reconciliation and enforcement'],role:'Founding PM, then Head of Product & Platform',stats:[['₦6B+','processed, about $4M'],['4M+','transactions'],['7,000+','agents and merchants'],['45%','better revenue capture']],stack:['Product strategy','PRDs','Analytics','Bank integrations','Agent networks'],link:''}
+const GH='https://github.com/Henry-Adeleke/';
+const EOS=GH+'enterprise-operating-system-case-study', COM=GH+'commerce-logistics-platform-case-study', WAL=GH+'wallet-payouts-api';
+const tick='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const badge=n=>n?`<span class="ev">${tick}Backed by ${n} public link${n>1?'s':''}</span>`:`<span class="ev" style="color:var(--mute);background:var(--panel)">Reference available on request</span>`;
+const linkset=ls=>ls.length?`<div class="links">${ls.map(l=>`<a href="${l[2]}"><b>${esc(l[0])}</b><span>${esc(l[1])}</span></a>`).join('')}</div>`:'';
+
+const claims=[
+ ['01','I build large systems end to end','In 2026 I designed and wrote most of the code for two production platforms: about 494,000 lines, 1,100+ API endpoints, 244 data models and 1,800+ commits, from architecture to deployment.',[['Enterprise case study','architecture, modules, data model',EOS],['Commerce case study','architecture, dispatch, payments',COM]]],
+ ['02','Correctness where money moves','Double-entry ledgers in integer kobo, idempotent payouts, signed webhooks and reconciliation of uncertain transfers, in production and in a public, tested codebase.',[['wallet-payouts-api','39 tests, CI on every push',WAL],['Money and payouts design','the ledger and funding model',EOS+'/blob/main/docs/03-money-wallets-payouts.md']]],
+ ['03','AI that acts safely on real data','An AI agent that reads live finance, HR and payroll data and prepares actions, with signed short-lived delegation and a human approving every write.',[['AI agent design','tools, staged actions, guardrails',EOS+'/blob/main/docs/04-ai-agent-design.md']]],
+ ['04','Product judgment from zero to scale','As founding product manager, I designed a government revenue platform from a blank page and led it to a second state on one product core.',[]]
 ];
-document.getElementById('projects').innerHTML=projects.map(p=>`<article class="proj"><div><p class="kicker">${esc(p.kicker)}</p><h3>${esc(p.title)}</h3><p class="d">${esc(p.text)}</p><ul>${p.points.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${p.link?`<a class="go" href="${p.link}">Read the full case study</a>`:''}</div><div class="shot"><p class="role">${esc(p.role)}</p><div class="big">${p.stats.map(s=>`<div><div class="num">${esc(s[0])}</div><small>${esc(s[1])}</small></div>`).join('')}</div><div class="stack">${p.stack.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></article>`).join('');
+document.getElementById('claimlist').innerHTML=claims.map(c=>`<div class="claim"><div class="row"><span class="mono">Claim ${c[0]}</span>${badge(c[3].length)}</div><h3>${esc(c[1])}</h3><p>${esc(c[2])}</p>${linkset(c[3])}</div>`).join('');
 
-const rules=[['Double-entry ledger','Every change is a balanced journal: money moves, it never appears or disappears.'],['Integer kobo','No floating point anywhere near money.'],['Idempotent writes','Retries return the same result; a reused key with a different request is refused.'],['No double salary','One payment per source per person, enforced under locks.'],['Signed webhooks','HMAC-SHA512, timing-safe, duplicates ignored.'],['Honest uncertainty','A lost provider answer stays held until reconciliation decides.'],['Concurrency tested','50 simultaneous releases against room for 10: exactly 10 succeed.']];
-document.getElementById('rules').innerHTML=rules.map(r=>`<li><b>${esc(r[0])}</b><span>${esc(r[1])}</span></li>`).join('');
+const results=[
+ ['494k','lines of production code','Two platforms in 2026 · 807 of 827 and 1,025 of 1,206 commits are mine',[['Both case studies','architecture and scale',EOS]]],
+ ['10 of 50','simultaneous payouts allowed, exactly as funded','An envelope can afford 10; 50 fire at once; none overspent',[['The test','test/wallet.test.ts',WAL+'/blob/main/test/wallet.test.ts']]],
+ ['₦6B+','processed, about $4M, across 4M+ transactions','Government revenue platform, product lead',[]],
+ ['7,000+','agents and merchants, grown from zero','Same platform · plus 45% better revenue capture',[]]
+];
+document.getElementById('results').innerHTML=results.map((r,i)=>`<div class="r"><span class="mono" style="color:var(--mute)">Result 0${i+1}</span><div class="big" style="margin-top:6px">${esc(r[0])}</div><div class="what">${esc(r[1])}</div><p class="ctx">${esc(r[2])}</p><div class="foot">${badge(r[3].length)}${linkset(r[3])}</div></div>`).join('');
 
-const how=[['Plan before code','Specification, data model and test checklist first.'],['Safety where money moves','Ledgers, idempotency, signed webhooks, audit and approval.'],['Real users first','Field research with staff, agents and customers.'],['Document as I build','Architecture maps, API specs and test manuals ship with the code.']];
-document.getElementById('how').innerHTML=how.map(h=>`<div><b>${esc(h[0])}</b><p>${esc(h[1])}</p></div>`).join('');
+const projects=[
+ ['2026 · Featured','Enterprise operating system for a multi-subsidiary group','Finance, staff wallets and bank payouts, payroll, procurement with 3-way matching, HR, face-recognition attendance, project and product management, and an AI agent layer, across web, a staff portal and 2 Flutter apps.','One system replaced spreadsheets and chat groups for money, people and work across the group, with every approval and payment audited.','Product owner, architect, main engineer','Oct 2026 – present','Next.js, TypeScript, Fastify, Prisma, PostgreSQL, Redis, BullMQ, Flutter, n8n, Docker',[['Case study','9 technical documents',EOS]]],
+ ['2026 · Featured','Commerce, logistics and AI platform for a food business','A storefront, a 100+ screen back office, point of sale and a driver app on one API, with automatic dispatch, three payment channels and an AI cooking assistant that builds the cart.','Online and in-store sales, warehouses, suppliers and door delivery run on one platform, with every hand-off confirmed and photographed.','Product owner, architect, lead engineer of a small team','May 2026 – present','React, Express, PostgreSQL, Supabase, Socket.io, Gemini, n8n, Nginx',[['Case study','9 technical documents',COM]]],
+ ['2026','wallet-payouts-api','A public TypeScript service showing the money rules I use in production: ledger, funded budgets, single approver, idempotency, signed webhooks and reconciliation.','39 tests including concurrency and lost-response cases; CI on Node 20 and 22.','Author','2026','TypeScript, Fastify, Zod, Vitest, GitHub Actions',[['Source','github.com/Henry-Adeleke/wallet-payouts-api',WAL]]],
+ ['2024 – 2026','Government revenue collection platform','Enumeration, billing, collection, reconciliation and enforcement for state revenue, with a network of field agents and merchants and bank integrations.','₦6B+ processed across 4M+ transactions; a second state live on the same core.','Founding PM, then Head of Product & Platform','Aug 2024 – Jan 2026','Bank integrations (Access, Keystone, GTBank), Monnify, Paystack, analytics',[]]
+];
+document.getElementById('projlist').innerHTML=projects.map(p=>`<div class="proj"><span class="mono">${esc(p[0])}</span><h3>${esc(p[1])}</h3><p class="desc">${esc(p[2])}</p><div class="out"><b>Outcome</b>${esc(p[3])}</div><dl class="meta"><dt class="mono">Role</dt><dd>${esc(p[4])}</dd><dt class="mono">When</dt><dd>${esc(p[5])}</dd><dt class="mono">Stack</dt><dd>${esc(p[6])}</dd></dl>${p[7].length?linkset(p[7]):`<p class="note">Client system · reference available on request</p>`}</div>`).join('');
 
-const chips=['TypeScript','JavaScript','Python','Dart','SQL','React','Next.js','Flutter','Node.js','Express','Fastify','PostgreSQL','Prisma','Supabase','Redis','BullMQ','Docker','GitHub Actions','Sentry','n8n','Claude API','OpenAI API','Gemini API','MediaPipe','Monnify','Paystack','Moniepoint','Jira','Linear','Figma','Mixpanel'];
-document.getElementById('chips').innerHTML=chips.map(c=>`<span>${esc(c)}</span>`).join('');
+const fallback=[['wallet-payouts-api','Wallet and payouts API: double-entry ledger, idempotent transfers, signed webhooks, TypeScript','TypeScript'],['enterprise-operating-system-case-study','Case study: enterprise operating system with AI agent, wallets, payroll, HR and project management',''],['commerce-logistics-platform-case-study','Case study: commerce, logistics and AI platform with dispatch engine, payments and wallets','']];
+const repoCard=(n,d,lang,extra)=>`<a class="repo" href="${GH}${encodeURIComponent(n)}"><b>${esc(n)}</b><p>${esc(d||'')}</p><small>${esc([lang,extra].filter(Boolean).join(' · '))}</small></a>`;
+const list=document.getElementById('repolist');
+list.innerHTML=fallback.map(r=>repoCard(r[0],r[1],r[2])).join('');
+fetch('https://api.github.com/users/Henry-Adeleke/repos?per_page=100&sort=pushed').then(r=>r.ok?r.json():Promise.reject()).then(rs=>{
+  const shown=rs.filter(r=>!r.fork&&r.name.toLowerCase()!=='henry-adeleke'&&!r.name.toLowerCase().endsWith('.github.io')).sort((a,b)=>b.stargazers_count-a.stargazers_count||new Date(b.pushed_at)-new Date(a.pushed_at)).slice(0,6);
+  if(!shown.length)return;
+  list.innerHTML=shown.map(r=>repoCard(r.name,r.description,r.language,'updated '+new Date(r.pushed_at).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))).join('');
+}).catch(()=>{document.getElementById('reponote').textContent='Showing a saved list; open GitHub for the latest.'});
 
-const tl=[['Jan 2026 – now','Chief Innovation Officer','Bems Group','Hands-on product and engineering lead. Set the direction and wrote most of the code for two production platforms.'],['Jan 2025 – Jan 2026','Head of Product & Platform','BemsSoft Hub Ltd (Bems Group)','Led the revenue platform to ₦6B+ processed and a second state; owned the bank integrations.'],['Aug 2024 – Jan 2025','Founding Product Manager','BemsSoft Hub Ltd (Bems Group)','Designed the revenue platform from zero: discovery, specifications, workflows and metrics.'],['Mar 2019 – Jun 2024','Product & Systems Consultant','Independent, remote','Discovery, requirements and MVP scopes for 10+ B2B businesses, including 3 launches.']];
-document.getElementById('tl').innerHTML=tl.map(t=>`<li><div class="when">${esc(t[0])}</div><div><h3>${esc(t[1])}</h3><div class="org">${esc(t[2])}</div><p>${esc(t[3])}</p></div></li>`).join('');
+const jobs=[
+ ['Jan 2026 – present · Current','Chief Innovation Officer, Bems Group','Lead innovation and technology across the group, hands-on: I set the product direction and wrote most of the code for two production platforms.',['Built the enterprise operating system: 287k lines, 440 endpoints, 171 models','Built the commerce, logistics and AI platform: 207k lines, 702 endpoints, 73 tables']],
+ ['Jan 2025 – Jan 2026','Head of Product & Platform, BemsSoft Hub Ltd (Bems Group)','Led product and platform for the government revenue platform.',['₦6B+ processed across 4M+ transactions; 7,000+ agents and merchants','45% better revenue capture; second state on one product core']],
+ ['Aug 2024 – Jan 2025','Founding Product Manager, BemsSoft Hub Ltd (Bems Group)','Designed the revenue platform from zero: discovery, specifications, workflows and the first metrics framework.',[]],
+ ['Mar 2019 – Jun 2024','Product & Systems Consultant, independent','Discovery, system requirements and MVP scopes for 10+ B2B commerce, marketplace and platform businesses, including 3 launches.',[]]
+];
+document.getElementById('joblist').innerHTML=jobs.map(j=>`<div class="job"><span class="mono">${esc(j[0])}</span><h3>${esc(j[1])}</h3><p>${esc(j[2])}</p>${j[3].length?`<ul>${j[3].map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>`).join('');
 
-const btn=document.getElementById('copy');
-btn.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('mail').textContent);btn.textContent='Copied'}catch(e){btn.textContent='Select to copy'}setTimeout(()=>btn.textContent='Copy',2000)});
+const skills=[['Languages','TypeScript, JavaScript, Python, Dart, SQL'],['Web and mobile','React, Next.js, Vite, Tailwind CSS, Flutter'],['Back end and data','Node.js, Express, Fastify, REST, Socket.io, PostgreSQL, Prisma, Supabase, Redis, BullMQ'],['AI','AI agents and tool calling, n8n, Claude, OpenAI and Gemini APIs, MediaPipe'],['Money','Ledgers, wallets, payouts, reconciliation, Monnify, Paystack, Moniepoint'],['Delivery','Docker, Nginx, Traefik, GitHub Actions, Sentry, Vitest'],['Product','Discovery, PRDs, roadmaps, OKRs, KPIs, Jira, Linear, Figma, Mixpanel'],['How I work','Specification and data model before code. I lead engineering through AI coding agents: I write the architecture, set the rules, and review, test and own every change.']];
+document.getElementById('skilllist').innerHTML=skills.map(s=>`<dt class="mono">${esc(s[0])}</dt><dd>${esc(s[1])}</dd>`).join('');
+
+const b=document.getElementById('copy');
+const copy=async()=>{const t=document.getElementById('mail').textContent;try{await navigator.clipboard.writeText(t);b.textContent='Email copied'}catch(e){b.textContent='Select the address below'}setTimeout(()=>b.textContent='Copy email',2200)};
+b.addEventListener('click',copy);
+document.getElementById('mail2').addEventListener('click',e=>{e.preventDefault();copy();document.getElementById('top').scrollIntoView()});
 }
 </script>
 </body>
